@@ -180,9 +180,14 @@ Through hands-on exercises and the House Price Prediction competition, I gained 
 This learning journey represents an important step towards my long-term goal of developing expertise in **Artificial Intelligence and Machine Learning Engineering**.
 
 ---
+---
+
+## Connect with Me
 
 **Author:** Shahzaib
 
 **GitHub:** [mshahzaib101-tech](https://github.com/mshahzaib101-tech)
+
+**LinkedIn:** [Shahzaib – LinkedIn Profile](https://www.linkedin.com/in/shahzaib-arshad-20aaba3b5/)
 
 **Repository:** [Kaggle-Introduction-to-Machine-Learning](https://github.com/mshahzaib101-tech/Kaggle-Introduction-to-Machine-Learning)
